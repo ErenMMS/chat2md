@@ -2,7 +2,7 @@ $ErrorActionPreference = "Stop"
 
 $root = Resolve-Path -LiteralPath (Join-Path $PSScriptRoot "..")
 $dist = Join-Path $root "dist"
-$zip = Join-Path $dist "llm-chat-markdown-exporter.zip"
+$zip = Join-Path $dist "ai-chatbot-markdown-exporter.zip"
 
 if (Test-Path -LiteralPath $dist) {
   Remove-Item -LiteralPath $dist -Recurse -Force

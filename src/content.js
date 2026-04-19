@@ -1,8 +1,8 @@
 (() => {
-if (globalThis.__LLM_CHAT_MARKDOWN_EXPORTER_LOADED__) {
+if (globalThis.__AI_CHATBOT_MARKDOWN_EXPORTER_LOADED__) {
   return;
 }
-globalThis.__LLM_CHAT_MARKDOWN_EXPORTER_LOADED__ = true;
+globalThis.__AI_CHATBOT_MARKDOWN_EXPORTER_LOADED__ = true;
 
 const SITE_ADAPTERS = [
   {

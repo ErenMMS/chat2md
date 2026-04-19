@@ -1,6 +1,6 @@
 # Privacy
 
-LLM Chat Markdown Exporter processes conversations locally in your browser.
+AI Chatbot Markdown Exporter processes conversations locally in your browser.
 
 - No remote server is used.
 - No analytics are collected.

@@ -1,4 +1,4 @@
-# LLM Chat Markdown Exporter
+# AI Chatbot Markdown Exporter
 
 Export conversations from popular LLM web apps as clean Markdown.
 
@@ -67,7 +67,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\package.ps1
 This creates:
 
 ```text
-dist/llm-chat-markdown-exporter.zip
+dist/ai-chatbot-markdown-exporter.zip
 ```
 
 ## Project Structure
